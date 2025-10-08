@@ -1,0 +1,11 @@
+﻿empolyee_id,emp_name,joining_date,dept,basic salary,location,DA,HRA,PF,LOAN
+1,abhi,21-10-2013,cs,30000,banglore,2400,600,3600,600
+2,bhuvi,11-03-2009,sales,34000,manglore,2720,680,4080,680
+3,chethu,28-11-2018,hr,34500,delhi,2760,690,4140,690
+4,dev,02-06-2020,cs,40000,mumbai,3200,800,4800,800
+5,elli,22-01-2021,sales,36400,banglore,2912,728,4368,728
+6,ram,11-10-2022,sales,30000,delhi,2400,600,3600,600
+7,hali,12-10-2022,sales,45000,mangalore ,3600,900,5400,900
+8,koli,13-10-2022,sales,14500,delhi,1160,290,1740,290
+9,rohith,14-10-2022,sales,25645,bangalore,2051.6,512.9,3077.4,512.9
+10,hardhik,15-10-2022,sales,30000,mumbai,2400,600,3600,600
